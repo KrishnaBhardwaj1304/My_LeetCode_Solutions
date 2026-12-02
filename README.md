@@ -24,6 +24,7 @@ This repository documents my journey of mastering Data Structures and Algorithms
 | [0496-next-greater-element-i](https://github.com/KrishnaBhardwaj1304/My_LeetCode_Solutions/tree/main/0496-next-greater-element-i/) | Easy |
 | [0560-subarray-sum-equals-k](https://github.com/KrishnaBhardwaj1304/My_LeetCode_Solutions/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/KrishnaBhardwaj1304/My_LeetCode_Solutions/tree/main/0653-two-sum-iv-input-is-a-bst/) | Easy |
+| [0763-partition-labels](https://github.com/KrishnaBhardwaj1304/My_LeetCode_Solutions/tree/main/0763-partition-labels/) | Medium |
 | [0904-fruit-into-baskets](https://github.com/KrishnaBhardwaj1304/My_LeetCode_Solutions/tree/main/0904-fruit-into-baskets/) | Medium |
 | [1146-snapshot-array](https://github.com/KrishnaBhardwaj1304/My_LeetCode_Solutions/tree/main/1146-snapshot-array/) | Medium |
 | [1684-count-the-number-of-consistent-strings](https://github.com/KrishnaBhardwaj1304/My_LeetCode_Solutions/tree/main/1684-count-the-number-of-consistent-strings/) | Easy |
@@ -52,6 +53,7 @@ This repository documents my journey of mastering Data Structures and Algorithms
 | [0424-longest-repeating-character-replacement](https://github.com/KrishnaBhardwaj1304/My_LeetCode_Solutions/tree/main/0424-longest-repeating-character-replacement/) | Medium |
 | [0438-find-all-anagrams-in-a-string](https://github.com/KrishnaBhardwaj1304/My_LeetCode_Solutions/tree/main/0438-find-all-anagrams-in-a-string/) | Medium |
 | [0443-string-compression](https://github.com/KrishnaBhardwaj1304/My_LeetCode_Solutions/tree/main/0443-string-compression/) | Medium |
+| [0763-partition-labels](https://github.com/KrishnaBhardwaj1304/My_LeetCode_Solutions/tree/main/0763-partition-labels/) | Medium |
 | [0844-backspace-string-compare](https://github.com/KrishnaBhardwaj1304/My_LeetCode_Solutions/tree/main/0844-backspace-string-compare/) | Easy |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/KrishnaBhardwaj1304/My_LeetCode_Solutions/tree/main/0921-minimum-add-to-make-parentheses-valid/) | Medium |
 | [1154-day-of-the-year](https://github.com/KrishnaBhardwaj1304/My_LeetCode_Solutions/tree/main/1154-day-of-the-year/) | Easy |
@@ -186,6 +188,7 @@ This repository documents my journey of mastering Data Structures and Algorithms
 | [0287-find-the-duplicate-number](https://github.com/KrishnaBhardwaj1304/My_LeetCode_Solutions/tree/main/0287-find-the-duplicate-number/) | Medium |
 | [0443-string-compression](https://github.com/KrishnaBhardwaj1304/My_LeetCode_Solutions/tree/main/0443-string-compression/) | Medium |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/KrishnaBhardwaj1304/My_LeetCode_Solutions/tree/main/0653-two-sum-iv-input-is-a-bst/) | Easy |
+| [0763-partition-labels](https://github.com/KrishnaBhardwaj1304/My_LeetCode_Solutions/tree/main/0763-partition-labels/) | Medium |
 | [0844-backspace-string-compare](https://github.com/KrishnaBhardwaj1304/My_LeetCode_Solutions/tree/main/0844-backspace-string-compare/) | Easy |
 | [0876-middle-of-the-linked-list](https://github.com/KrishnaBhardwaj1304/My_LeetCode_Solutions/tree/main/0876-middle-of-the-linked-list/) | Easy |
 | [0977-squares-of-a-sorted-array](https://github.com/KrishnaBhardwaj1304/My_LeetCode_Solutions/tree/main/0977-squares-of-a-sorted-array/) | Easy |
@@ -340,6 +343,7 @@ This repository documents my journey of mastering Data Structures and Algorithms
 | ------- | ------- |
 | [0402-remove-k-digits](https://github.com/KrishnaBhardwaj1304/My_LeetCode_Solutions/tree/main/0402-remove-k-digits/) | Medium |
 | [0435-non-overlapping-intervals](https://github.com/KrishnaBhardwaj1304/My_LeetCode_Solutions/tree/main/0435-non-overlapping-intervals/) | Medium |
+| [0763-partition-labels](https://github.com/KrishnaBhardwaj1304/My_LeetCode_Solutions/tree/main/0763-partition-labels/) | Medium |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/KrishnaBhardwaj1304/My_LeetCode_Solutions/tree/main/0921-minimum-add-to-make-parentheses-valid/) | Medium |
 ## Simulation
 | Problem Name | Difficulty |
