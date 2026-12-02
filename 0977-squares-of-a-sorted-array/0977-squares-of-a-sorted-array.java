@@ -1,14 +1,26 @@
 class Solution {
     public int[] sortedSquares(int[] nums) {
-        HashMap<Integer , Integer> map = new HashMap<>();
+        int [] arr = new int[nums.length];
+        int i = 0 ; 
+        int j = nums.length - 1;
+        int k = nums.length - 1;
 
-        for(int i = 0 ; i < nums.length ;i++ ){
-            map.put(nums[i], nums[i]*nums[i]);
+        while(i <= j){
+
+            if(Math.abs(nums[i]) <= Math.abs(nums[j])){
+                
+                arr[k] = nums[j]*nums[j];
+                k --;
+                j --;
+            }
+
+            else if(Math.abs(nums[i]) > Math.abs(nums[j])){
+                arr[k] = nums[i]*nums[i];
+                k--;
+                i++;
+            }
+
         }
-        for(int i = 0; i < nums.length; i++){
-            nums[i] = map.get(nums[i]);
-        }
-        Arrays.sort(nums);
-        return nums;
+        return arr;
     }
 }
