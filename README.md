@@ -124,6 +124,7 @@ This repository documents my journey of mastering Data Structures and Algorithms
 | [0506-relative-ranks](https://github.com/KrishnaBhardwaj1304/My_LeetCode_Solutions/tree/main/0506-relative-ranks/) | Easy |
 | [0540-single-element-in-a-sorted-array](https://github.com/KrishnaBhardwaj1304/My_LeetCode_Solutions/tree/main/0540-single-element-in-a-sorted-array/) | Medium |
 | [0560-subarray-sum-equals-k](https://github.com/KrishnaBhardwaj1304/My_LeetCode_Solutions/tree/main/0560-subarray-sum-equals-k/) | Medium |
+| [0622-design-circular-queue](https://github.com/KrishnaBhardwaj1304/My_LeetCode_Solutions/tree/main/0622-design-circular-queue/) | Medium |
 | [0643-maximum-average-subarray-i](https://github.com/KrishnaBhardwaj1304/My_LeetCode_Solutions/tree/main/0643-maximum-average-subarray-i/) | Easy |
 | [0704-binary-search](https://github.com/KrishnaBhardwaj1304/My_LeetCode_Solutions/tree/main/0704-binary-search/) | Easy |
 | [0713-subarray-product-less-than-k](https://github.com/KrishnaBhardwaj1304/My_LeetCode_Solutions/tree/main/0713-subarray-product-less-than-k/) | Medium |
@@ -268,6 +269,7 @@ This repository documents my journey of mastering Data Structures and Algorithms
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0239-sliding-window-maximum](https://github.com/KrishnaBhardwaj1304/My_LeetCode_Solutions/tree/main/0239-sliding-window-maximum/) | Hard |
+| [0622-design-circular-queue](https://github.com/KrishnaBhardwaj1304/My_LeetCode_Solutions/tree/main/0622-design-circular-queue/) | Medium |
 | [2444-count-subarrays-with-fixed-bounds](https://github.com/KrishnaBhardwaj1304/My_LeetCode_Solutions/tree/main/2444-count-subarrays-with-fixed-bounds/) | Hard |
 ## Heap (Priority Queue)
 | Problem Name | Difficulty |
@@ -292,12 +294,14 @@ This repository documents my journey of mastering Data Structures and Algorithms
 | [0147-insertion-sort-list](https://github.com/KrishnaBhardwaj1304/My_LeetCode_Solutions/tree/main/0147-insertion-sort-list/) | Medium |
 | [0237-delete-node-in-a-linked-list](https://github.com/KrishnaBhardwaj1304/My_LeetCode_Solutions/tree/main/0237-delete-node-in-a-linked-list/) | Medium |
 | [0445-add-two-numbers-ii](https://github.com/KrishnaBhardwaj1304/My_LeetCode_Solutions/tree/main/0445-add-two-numbers-ii/) | Medium |
+| [0622-design-circular-queue](https://github.com/KrishnaBhardwaj1304/My_LeetCode_Solutions/tree/main/0622-design-circular-queue/) | Medium |
 | [0876-middle-of-the-linked-list](https://github.com/KrishnaBhardwaj1304/My_LeetCode_Solutions/tree/main/0876-middle-of-the-linked-list/) | Easy |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/KrishnaBhardwaj1304/My_LeetCode_Solutions/tree/main/2095-delete-the-middle-node-of-a-linked-list/) | Medium |
 ## Design
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0303-range-sum-query-immutable](https://github.com/KrishnaBhardwaj1304/My_LeetCode_Solutions/tree/main/0303-range-sum-query-immutable/) | Easy |
+| [0622-design-circular-queue](https://github.com/KrishnaBhardwaj1304/My_LeetCode_Solutions/tree/main/0622-design-circular-queue/) | Medium |
 | [1146-snapshot-array](https://github.com/KrishnaBhardwaj1304/My_LeetCode_Solutions/tree/main/1146-snapshot-array/) | Medium |
 ## Math
 | Problem Name | Difficulty |
