@@ -102,6 +102,7 @@ This repository documents my journey of mastering Data Structures and Algorithms
 | [0073-set-matrix-zeroes](https://github.com/KrishnaBhardwaj1304/My_LeetCode_Solutions/tree/main/0073-set-matrix-zeroes/) | Medium |
 | [0074-search-a-2d-matrix](https://github.com/KrishnaBhardwaj1304/My_LeetCode_Solutions/tree/main/0074-search-a-2d-matrix/) | Medium |
 | [0075-sort-colors](https://github.com/KrishnaBhardwaj1304/My_LeetCode_Solutions/tree/main/0075-sort-colors/) | Medium |
+| [0078-subsets](https://github.com/KrishnaBhardwaj1304/My_LeetCode_Solutions/tree/main/0078-subsets/) | Medium |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/KrishnaBhardwaj1304/My_LeetCode_Solutions/tree/main/0105-construct-binary-tree-from-preorder-and-inorder-traversal/) | Medium |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/KrishnaBhardwaj1304/My_LeetCode_Solutions/tree/main/0108-convert-sorted-array-to-binary-search-tree/) | Easy |
 | [0128-longest-consecutive-sequence](https://github.com/KrishnaBhardwaj1304/My_LeetCode_Solutions/tree/main/0128-longest-consecutive-sequence/) | Medium |
@@ -226,6 +227,7 @@ This repository documents my journey of mastering Data Structures and Algorithms
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0078-subsets](https://github.com/KrishnaBhardwaj1304/My_LeetCode_Solutions/tree/main/0078-subsets/) | Medium |
 | [0231-power-of-two](https://github.com/KrishnaBhardwaj1304/My_LeetCode_Solutions/tree/main/0231-power-of-two/) | Easy |
 | [0287-find-the-duplicate-number](https://github.com/KrishnaBhardwaj1304/My_LeetCode_Solutions/tree/main/0287-find-the-duplicate-number/) | Medium |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/KrishnaBhardwaj1304/My_LeetCode_Solutions/tree/main/1342-number-of-steps-to-reduce-a-number-to-zero/) | Easy |
@@ -466,6 +468,7 @@ This repository documents my journey of mastering Data Structures and Algorithms
 ## Backtracking
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0078-subsets](https://github.com/KrishnaBhardwaj1304/My_LeetCode_Solutions/tree/main/0078-subsets/) | Medium |
 | [0113-path-sum-ii](https://github.com/KrishnaBhardwaj1304/My_LeetCode_Solutions/tree/main/0113-path-sum-ii/) | Medium |
 | [0257-binary-tree-paths](https://github.com/KrishnaBhardwaj1304/My_LeetCode_Solutions/tree/main/0257-binary-tree-paths/) | Easy |
 ## Divide and Conquer
