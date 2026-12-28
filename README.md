@@ -231,6 +231,7 @@ This repository documents my journey of mastering Data Structures and Algorithms
 | [0078-subsets](https://github.com/KrishnaBhardwaj1304/My_LeetCode_Solutions/tree/main/0078-subsets/) | Medium |
 | [0231-power-of-two](https://github.com/KrishnaBhardwaj1304/My_LeetCode_Solutions/tree/main/0231-power-of-two/) | Easy |
 | [0287-find-the-duplicate-number](https://github.com/KrishnaBhardwaj1304/My_LeetCode_Solutions/tree/main/0287-find-the-duplicate-number/) | Medium |
+| [0779-k-th-symbol-in-grammar](https://github.com/KrishnaBhardwaj1304/My_LeetCode_Solutions/tree/main/0779-k-th-symbol-in-grammar/) | Medium |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/KrishnaBhardwaj1304/My_LeetCode_Solutions/tree/main/1342-number-of-steps-to-reduce-a-number-to-zero/) | Easy |
 | [1684-count-the-number-of-consistent-strings](https://github.com/KrishnaBhardwaj1304/My_LeetCode_Solutions/tree/main/1684-count-the-number-of-consistent-strings/) | Easy |
 ## Dynamic Programming
@@ -320,6 +321,7 @@ This repository documents my journey of mastering Data Structures and Algorithms
 | [0445-add-two-numbers-ii](https://github.com/KrishnaBhardwaj1304/My_LeetCode_Solutions/tree/main/0445-add-two-numbers-ii/) | Medium |
 | [0492-construct-the-rectangle](https://github.com/KrishnaBhardwaj1304/My_LeetCode_Solutions/tree/main/0492-construct-the-rectangle/) | Easy |
 | [0728-self-dividing-numbers](https://github.com/KrishnaBhardwaj1304/My_LeetCode_Solutions/tree/main/0728-self-dividing-numbers/) | Easy |
+| [0779-k-th-symbol-in-grammar](https://github.com/KrishnaBhardwaj1304/My_LeetCode_Solutions/tree/main/0779-k-th-symbol-in-grammar/) | Medium |
 | [0989-add-to-array-form-of-integer](https://github.com/KrishnaBhardwaj1304/My_LeetCode_Solutions/tree/main/0989-add-to-array-form-of-integer/) | Easy |
 | [1154-day-of-the-year](https://github.com/KrishnaBhardwaj1304/My_LeetCode_Solutions/tree/main/1154-day-of-the-year/) | Easy |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/KrishnaBhardwaj1304/My_LeetCode_Solutions/tree/main/1342-number-of-steps-to-reduce-a-number-to-zero/) | Easy |
@@ -333,6 +335,7 @@ This repository documents my journey of mastering Data Structures and Algorithms
 | [0002-add-two-numbers](https://github.com/KrishnaBhardwaj1304/My_LeetCode_Solutions/tree/main/0002-add-two-numbers/) | Medium |
 | [0231-power-of-two](https://github.com/KrishnaBhardwaj1304/My_LeetCode_Solutions/tree/main/0231-power-of-two/) | Easy |
 | [0394-decode-string](https://github.com/KrishnaBhardwaj1304/My_LeetCode_Solutions/tree/main/0394-decode-string/) | Medium |
+| [0779-k-th-symbol-in-grammar](https://github.com/KrishnaBhardwaj1304/My_LeetCode_Solutions/tree/main/0779-k-th-symbol-in-grammar/) | Medium |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
