@@ -98,6 +98,7 @@ This repository documents my journey of mastering Data Structures and Algorithms
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/KrishnaBhardwaj1304/My_LeetCode_Solutions/tree/main/0034-find-first-and-last-position-of-element-in-sorted-array/) | Medium |
 | [0035-search-insert-position](https://github.com/KrishnaBhardwaj1304/My_LeetCode_Solutions/tree/main/0035-search-insert-position/) | Easy |
 | [0042-trapping-rain-water](https://github.com/KrishnaBhardwaj1304/My_LeetCode_Solutions/tree/main/0042-trapping-rain-water/) | Hard |
+| [0046-permutations](https://github.com/KrishnaBhardwaj1304/My_LeetCode_Solutions/tree/main/0046-permutations/) | Medium |
 | [0049-group-anagrams](https://github.com/KrishnaBhardwaj1304/My_LeetCode_Solutions/tree/main/0049-group-anagrams/) | Medium |
 | [0057-insert-interval](https://github.com/KrishnaBhardwaj1304/My_LeetCode_Solutions/tree/main/0057-insert-interval/) | Medium |
 | [0073-set-matrix-zeroes](https://github.com/KrishnaBhardwaj1304/My_LeetCode_Solutions/tree/main/0073-set-matrix-zeroes/) | Medium |
@@ -474,6 +475,7 @@ This repository documents my journey of mastering Data Structures and Algorithms
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0022-generate-parentheses](https://github.com/KrishnaBhardwaj1304/My_LeetCode_Solutions/tree/main/0022-generate-parentheses/) | Medium |
+| [0046-permutations](https://github.com/KrishnaBhardwaj1304/My_LeetCode_Solutions/tree/main/0046-permutations/) | Medium |
 | [0078-subsets](https://github.com/KrishnaBhardwaj1304/My_LeetCode_Solutions/tree/main/0078-subsets/) | Medium |
 | [0113-path-sum-ii](https://github.com/KrishnaBhardwaj1304/My_LeetCode_Solutions/tree/main/0113-path-sum-ii/) | Medium |
 | [0257-binary-tree-paths](https://github.com/KrishnaBhardwaj1304/My_LeetCode_Solutions/tree/main/0257-binary-tree-paths/) | Easy |
