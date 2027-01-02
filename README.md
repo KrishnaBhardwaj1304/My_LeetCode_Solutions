@@ -245,6 +245,7 @@ This repository documents my journey of mastering Data Structures and Algorithms
 | [0022-generate-parentheses](https://github.com/KrishnaBhardwaj1304/My_LeetCode_Solutions/tree/main/0022-generate-parentheses/) | Medium |
 | [0042-trapping-rain-water](https://github.com/KrishnaBhardwaj1304/My_LeetCode_Solutions/tree/main/0042-trapping-rain-water/) | Hard |
 | [0435-non-overlapping-intervals](https://github.com/KrishnaBhardwaj1304/My_LeetCode_Solutions/tree/main/0435-non-overlapping-intervals/) | Medium |
+| [0509-fibonacci-number](https://github.com/KrishnaBhardwaj1304/My_LeetCode_Solutions/tree/main/0509-fibonacci-number/) | Easy |
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -326,6 +327,7 @@ This repository documents my journey of mastering Data Structures and Algorithms
 | [0441-arranging-coins](https://github.com/KrishnaBhardwaj1304/My_LeetCode_Solutions/tree/main/0441-arranging-coins/) | Easy |
 | [0445-add-two-numbers-ii](https://github.com/KrishnaBhardwaj1304/My_LeetCode_Solutions/tree/main/0445-add-two-numbers-ii/) | Medium |
 | [0492-construct-the-rectangle](https://github.com/KrishnaBhardwaj1304/My_LeetCode_Solutions/tree/main/0492-construct-the-rectangle/) | Easy |
+| [0509-fibonacci-number](https://github.com/KrishnaBhardwaj1304/My_LeetCode_Solutions/tree/main/0509-fibonacci-number/) | Easy |
 | [0728-self-dividing-numbers](https://github.com/KrishnaBhardwaj1304/My_LeetCode_Solutions/tree/main/0728-self-dividing-numbers/) | Easy |
 | [0779-k-th-symbol-in-grammar](https://github.com/KrishnaBhardwaj1304/My_LeetCode_Solutions/tree/main/0779-k-th-symbol-in-grammar/) | Medium |
 | [0989-add-to-array-form-of-integer](https://github.com/KrishnaBhardwaj1304/My_LeetCode_Solutions/tree/main/0989-add-to-array-form-of-integer/) | Easy |
@@ -343,6 +345,7 @@ This repository documents my journey of mastering Data Structures and Algorithms
 | [0231-power-of-two](https://github.com/KrishnaBhardwaj1304/My_LeetCode_Solutions/tree/main/0231-power-of-two/) | Easy |
 | [0326-power-of-three](https://github.com/KrishnaBhardwaj1304/My_LeetCode_Solutions/tree/main/0326-power-of-three/) | Easy |
 | [0394-decode-string](https://github.com/KrishnaBhardwaj1304/My_LeetCode_Solutions/tree/main/0394-decode-string/) | Medium |
+| [0509-fibonacci-number](https://github.com/KrishnaBhardwaj1304/My_LeetCode_Solutions/tree/main/0509-fibonacci-number/) | Easy |
 | [0779-k-th-symbol-in-grammar](https://github.com/KrishnaBhardwaj1304/My_LeetCode_Solutions/tree/main/0779-k-th-symbol-in-grammar/) | Medium |
 ## Sorting
 | Problem Name | Difficulty |
@@ -546,4 +549,8 @@ This repository documents my journey of mastering Data Structures and Algorithms
 | ------- | ------- |
 | [0022-generate-parentheses](https://github.com/KrishnaBhardwaj1304/My_LeetCode_Solutions/tree/main/0022-generate-parentheses/) | Medium |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/KrishnaBhardwaj1304/My_LeetCode_Solutions/tree/main/0921-minimum-add-to-make-parentheses-valid/) | Medium |
+## Memoization
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0509-fibonacci-number](https://github.com/KrishnaBhardwaj1304/My_LeetCode_Solutions/tree/main/0509-fibonacci-number/) | Easy |
 <!---LeetCode Topics End-->
